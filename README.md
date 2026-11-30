@@ -55,7 +55,7 @@ This repository contains all tasks completed during my Artificial Intelligence I
 
 1. **Clone the repo:**
    ```bash
-
+   https://github.com/Harishetty7/CODSOFT/tree/main
 
 2. **Install dependencies:**
    ```bush
